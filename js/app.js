@@ -1,8 +1,3 @@
-// ==========================================================================
-// ROOT APPLICATION: app.js
-// Pusat Kendali State, Filter Global, dan Inisialisasi Vue Instance
-// ==========================================================================
-
 // 1. REGISTRASI FILTER GLOBAL (KRITERIA 1.2 & 1.7)
 // Memudahkan formatting teks/angka secara konsisten di seluruh komponen
 Vue.filter("rupiah", function (value) {
